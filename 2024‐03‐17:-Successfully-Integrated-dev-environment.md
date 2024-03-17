@@ -1,5 +1,3 @@
-# Date: 2024-03-17
-
 # Today's Goals:
 
 * Set up a ROS 2 C++ package for publishing messages.
